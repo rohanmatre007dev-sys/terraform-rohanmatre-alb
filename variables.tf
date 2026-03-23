@@ -11,7 +11,7 @@ variable "create_elb" {
 variable "region" {
   description = "AWS region where ELB will be created"
   type        = string
-  default     = "ap-south-1"
+  # default     = "ap-south-1"
 }
 
 variable "environment" {
